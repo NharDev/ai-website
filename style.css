@@ -6,6 +6,7 @@ body {
   color: white;
   font-family: "Poppins", "Cairo", Arial;
   text-align: center;
+  transition: background-color 0.6s, color 0.6s;
   margin: 0px;
 }
 
@@ -402,4 +403,49 @@ tr:hover {
 
 .light .footer {
   background-color: white;
+}
+
+/* ===== day and night change slowly ===== */
+
+.top,
+.box,
+.panel,
+.footer,
+.hero p,
+.words td {
+  transition: background-color 0.6s, color 0.6s;
+}
+
+/* ===== small hover animations ===== */
+
+.top a,
+.small,
+.back,
+.tab,
+.companies img,
+.cards td,
+td {
+  transition: 0.3s;
+}
+
+.back:hover,
+.small:hover {
+  transform: scale(1.05);
+}
+
+.companies a:hover img {
+  transform: translateY(-5px);
+}
+
+.cards td:hover {
+  transform: translateY(-4px);
+}
+
+/* the sun and moon turn a little when the theme changes */
+.icon {
+  transition: transform 0.6s;
+}
+
+.light .icon {
+  transform: rotate(360deg);
 }

@@ -14,7 +14,6 @@ function start() {
     toArabic();
   }
   sayHello();
-  typeTitle();
 }
 
 
@@ -27,10 +26,6 @@ function translatePage() {
     localStorage.setItem("lang", "ar");
     toArabic();
     sayHello();
-    var title = document.getElementById("title");
-    if (title != null) {
-      title.innerHTML = title.getAttribute("data-text-ar");
-    }
   }
 }
 
@@ -92,29 +87,7 @@ function sayHello() {
 }
 
 
-// 4. write the title letter by letter
-var letter = 0;
-
-function typeTitle() {
-  var title = document.getElementById("title");
-  if (title == null) {
-    return;
-  }
-
-  var text = title.getAttribute("data-text");
-  if (localStorage.getItem("lang") == "ar") {
-    text = title.getAttribute("data-text-ar");
-  }
-
-  if (letter < text.length) {
-    title.innerHTML = text.substring(0, letter + 1);
-    letter = letter + 1;
-    setTimeout(typeTitle, 90);
-  }
-}
-
-
-// 5. the steps on the how page: show one step and hide the others
+// 4. the steps on the how page: show one step and hide the others
 function showStep(number) {
   for (var i = 1; i <= 4; i++) {
     document.getElementById("step" + i).classList.add("hidden");
@@ -125,7 +98,7 @@ function showStep(number) {
 }
 
 
-// 6. show all the models in the leaderboard
+// 5. show all the models in the leaderboard
 function showMore() {
   var rows = document.getElementsByClassName("more");
   for (var i = 0; i < rows.length; i++) {
