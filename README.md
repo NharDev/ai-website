@@ -1,21 +1,27 @@
-# Artificial Intelligence
+# موقع الذكاء الاصطناعي
 
-A school project website about AI: how it works, the big AI companies (Anthropic, OpenAI, Google), their models, and a leaderboard of the strongest models.
+هاد موقع عملته عن الذكاء الاصطناعي , كيف بشتغل و شو اقوى الشركات فيه و النماذج تاعتهم و ليدر بورد ل اقوى النماذج
 
-## Pages
+## شو في بل موقع
 
-- `index.html` - home page, the companies and the leaderboard
-- `how.html` - how AI works, in 4 steps
-- `anthropic.html` - Anthropic and Claude
-- `openai.html` - OpenAI and ChatGPT
-- `google.html` - Google and Gemini
+- الصفحة الرئيسية فيها الشركات و تحتهم الليدر بورد
+- صفحة كيف بشتغل الذكاء الاصطناعي ب 4 خطوات بتكبس عليهم
+- صفحة ل Anthropic شكلها زي مجلة
+- صفحة ل OpenAI شكلها زي شات مع ChatGPT
+- صفحة ل Google شكلها زي نتايج البحث تاعت جوجل
+- في زر ترجمة عربي و انجليزي و زر ل الوضع الليلي و الصبح
 
-## Made with
+## كيف عملته
 
-HTML, CSS and a little JavaScript.
+اول اشي فكرت شو بدي احط و كيف بدي الموقع يكون و كل صفحة ب الوان لوجو الشركة تاعتها
 
-Leaderboard scores are from LMArena (November 2026).
+بعدين بنيت الموقع ب html و css و شوية جافا سكربت , و استعملت Claude ai يساعدني ب كتابة الكود و كنت اضل اجرب و اقله شو اغير لحد ما طلع الشكل الي بدي ياه , يعني الافكار و الشكل مني و Claude ساعد ب الكود
 
-## How I made it
+ارقام الليدر بورد من موقع LMArena (نوفمبر 2026) و الصور هي لوجوهات الشركات
 
-<!-- اكتب هون بكلامك كيف عملت الموقع -->
+## كيف تفتحه
+
+افتح index.html او ادخل ع الموقع:
+https://nhardev.github.io/ai-website/
+
+صنع بواسطة آدم نهار
