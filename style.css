@@ -1,0 +1,405 @@
+/* my style for the AI website */
+/* made by adam nhar */
+
+body {
+  background-color: #14142b;
+  color: white;
+  font-family: "Poppins", "Cairo", Arial;
+  text-align: center;
+  margin: 0px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* arabic writes from right to left */
+.arabic {
+  direction: rtl;
+}
+
+.arabic ul {
+  text-align: right;
+}
+
+/* the menu on top */
+.top {
+  background-color: black;
+  padding: 12px;
+  border-bottom: 4px solid #7b61ff;
+}
+
+.top a {
+  color: white;
+  font-size: 18px;
+  padding: 8px;
+  margin: 5px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.top a:hover {
+  background-color: #7b61ff;
+}
+
+/* the small buttons in the menu */
+.small {
+  background-color: #7b61ff;
+  color: white;
+  font-family: "Poppins", "Cairo", Arial;
+  font-size: 15px;
+  padding: 6px 12px;
+  margin: 3px;
+  border: none;
+  border-radius: 20px;
+}
+
+.small:hover {
+  background-color: white;
+  color: black;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* the big part on top of the page (no box) */
+.hero {
+  width: 60%;
+  margin: auto;
+  padding: 20px 0px 30px 0px;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #c9c6e8;
+}
+
+/* a box for the text */
+.box {
+  width: 55%;
+  margin: auto;
+  margin-bottom: 25px;
+  padding: 15px;
+  border: 3px solid #7b61ff;
+  border-radius: 15px;
+  background-color: #1f1f3d;
+}
+
+ul {
+  font-size: 18px;
+  text-align: left;
+}
+
+li {
+  margin: 6px;
+}
+
+/* tables */
+table {
+  margin: auto;
+  font-size: 17px;
+}
+
+th {
+  background-color: #7b61ff;
+  color: white;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+td {
+  border: 1px solid white;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+tr:hover {
+  background-color: #2e2e5c;
+}
+
+.gold {
+  background-color: #ffd700;
+  color: black;
+}
+
+.hidden {
+  display: none;
+}
+
+/* buttons */
+.back {
+  background-color: #7b61ff;
+  color: white;
+  font-family: "Poppins", "Cairo", Arial;
+  padding: 10px 18px;
+  font-size: 18px;
+  border: none;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.back:hover {
+  background-color: white;
+  color: black;
+}
+
+.logo {
+  width: 320px;
+  border: 3px solid white;
+  border-radius: 15px;
+}
+
+/* a strip for the fun fact (not a box) */
+.strip {
+  background-color: #7b61ff;
+  padding: 15px;
+  margin: 30px 0px;
+}
+
+.strip p {
+  margin: 5px;
+}
+
+.footer {
+  background-color: black;
+  padding: 5px;
+  margin-top: 30px;
+  border-radius: 20px 20px 0px 0px;
+}
+
+/* ===== home page ===== */
+
+#title {
+  color: #7b61ff;
+}
+
+.companies {
+  margin-bottom: 25px;
+}
+
+.companies td {
+  border: none;
+  padding: 10px;
+}
+
+/* stop the whole row from changing color, only the logo moves */
+.companies tr:hover {
+  background-color: transparent;
+}
+
+.companies img {
+  width: 200px;
+  height: 105px;
+  border: 3px solid white;
+  border-radius: 12px;
+}
+
+.companies a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.companies a:hover img {
+  border: 3px solid #7b61ff;
+}
+
+.companies a:hover {
+  color: #7b61ff;
+}
+
+/* ===== small cards next to each other ===== */
+
+.cards {
+  width: 70%;
+  margin-bottom: 25px;
+}
+
+.cards td {
+  width: 33%;
+  border: none;
+  background-color: #1f1f3d;
+  padding: 15px;
+  border-radius: 15px;
+  border-top: 5px solid #7b61ff;
+}
+
+.cards tr:hover {
+  background-color: transparent;
+}
+
+.cards h3 {
+  margin-top: 5px;
+}
+
+.cards p {
+  font-size: 16px;
+}
+
+/* ===== how it works page ===== */
+
+/* the 4 buttons on top */
+.tab {
+  background-color: #1f1f3d;
+  color: white;
+  font-family: "Poppins", "Cairo", Arial;
+  font-size: 17px;
+  padding: 10px 20px;
+  margin: 4px;
+  border: 2px solid #7b61ff;
+  border-radius: 25px;
+}
+
+.tab:hover {
+  background-color: #2e2e5c;
+}
+
+.active {
+  background-color: #7b61ff;
+}
+
+/* the step that you see */
+.panel {
+  width: 55%;
+  margin: 20px auto;
+  padding: 15px 25px;
+  border-left: 6px solid #ffd700;
+  background-color: #1f1f3d;
+  border-radius: 0px 15px 15px 0px;
+  text-align: left;
+}
+
+.panel h2 {
+  margin-top: 5px;
+}
+
+.number {
+  font-size: 50px;
+  font-weight: bold;
+  color: #ffd700;
+  margin: 0px;
+}
+
+.next {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.arabic .panel {
+  text-align: right;
+  border-left: none;
+  border-right: 6px solid #ffd700;
+  border-radius: 15px 0px 0px 15px;
+}
+
+/* the 4 small words next to each other */
+.words {
+  width: 70%;
+}
+
+.words td {
+  width: 25%;
+  border: none;
+  border-top: 3px solid #7b61ff;
+  border-radius: 0px;
+  font-size: 15px;
+}
+
+.words tr:hover {
+  background-color: transparent;
+}
+/* ===== light theme (day) ===== */
+
+.light {
+  background-color: #f3f1ff;
+  color: #1b1b2f;
+}
+
+.light .hero p {
+  color: #4a4670;
+}
+
+.light .top {
+  background-color: white;
+}
+
+.light .top a {
+  color: #1b1b2f;
+}
+
+.light .top a:hover {
+  color: white;
+}
+
+.light .box {
+  background-color: white;
+}
+
+.light td {
+  border: 1px solid #1b1b2f;
+}
+
+.light tr:hover {
+  background-color: #e4ddff;
+}
+
+.light .companies tr:hover,
+.light .cards tr:hover {
+  background-color: transparent;
+}
+
+.light .tab {
+  background-color: white;
+  color: #1b1b2f;
+}
+
+.light .active {
+  background-color: #7b61ff;
+  color: white;
+}
+
+.light .panel {
+  background-color: white;
+}
+
+.light .number,
+.light .next {
+  color: #7b61ff;
+}
+
+.light .words tr:hover {
+  background-color: transparent;
+}
+
+.light .words td {
+  border: none;
+  border-top: 3px solid #7b61ff;
+}
+
+.light .companies a {
+  color: #1b1b2f;
+}
+
+.light .companies img {
+  border: 3px solid #1b1b2f;
+}
+
+.light .cards td {
+  background-color: white;
+  border: none;
+  border-top: 5px solid #7b61ff;
+}
+
+.light .footer {
+  background-color: white;
+}

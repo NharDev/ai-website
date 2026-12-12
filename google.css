@@ -1,0 +1,140 @@
+/* google page - looks like google search results, with the colors of google */
+
+body {
+  background-color: white;
+  color: #3c4043;
+}
+
+.top {
+  background-color: white;
+  border-bottom: 4px solid #4285f4;
+}
+
+.top a {
+  color: #3c4043;
+}
+
+.top a:hover {
+  background-color: #4285f4;
+  color: white;
+}
+
+.small {
+  background-color: #4285f4;
+}
+
+.search-top {
+  padding-top: 30px;
+}
+
+.glogo {
+  width: 320px;
+}
+
+.searchbar {
+  width: 50%;
+  margin: 10px auto;
+  padding: 12px 22px;
+  text-align: left;
+  border: 1px solid #dfe1e5;
+  border-radius: 25px;
+}
+
+.searchbar:hover {
+  border: 1px solid #4285f4;
+}
+
+.results {
+  width: 50%;
+  margin: auto;
+  text-align: left;
+}
+
+.stats {
+  color: #70757a;
+  font-size: 14px;
+}
+
+.result {
+  margin: 25px 0px;
+}
+
+.url {
+  color: #202124;
+  font-size: 14px;
+  margin: 0px;
+}
+
+.rtitle {
+  color: #1a0dab;
+  font-size: 21px;
+  text-decoration: none;
+}
+
+.rtitle:hover {
+  text-decoration: underline;
+}
+
+.snippet {
+  color: #4d5156;
+  font-size: 15px;
+  margin: 4px 0px;
+}
+
+.sitelinks {
+  margin: 5px 0px;
+}
+
+.sitelinks td {
+  border: none;
+  padding: 6px 30px 6px 0px;
+  font-size: 15px;
+  color: #4d5156;
+}
+
+.sitelinks b {
+  color: #1a0dab;
+}
+
+.sitelinks tr:hover {
+  background-color: transparent;
+}
+
+.ask {
+  border: 1px solid #dadce0;
+  border-radius: 10px;
+  padding: 5px 18px;
+  margin-bottom: 30px;
+}
+
+summary {
+  padding: 10px 0px;
+  border-top: 1px solid #dadce0;
+}
+
+summary:hover {
+  color: #4285f4;
+}
+
+.back {
+  background-color: #4285f4;
+}
+
+.back:hover {
+  background-color: #ea4335;
+  color: white;
+}
+
+.footer {
+  background-color: #f1f3f4;
+  color: #3c4043;
+}
+
+.arabic .results,
+.arabic .searchbar {
+  text-align: right;
+}
+
+.arabic .sitelinks td {
+  padding: 6px 0px 6px 30px;
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Artificial Intelligence</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Cairo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="start()">
+
+  <div class="top">
+    <a href="index.html" data-ar="الرئيسية">Home</a>
+    <a href="how.html" data-ar="كيف يعمل">How AI Works</a>
+    <a href="anthropic.html">Anthropic</a>
+    <a href="openai.html">OpenAI</a>
+    <a href="google.html">Google</a>
+    <button class="small" id="langButton" onclick="translatePage()">عربي</button>
+    <button class="small" id="themeButton" onclick="changeTheme()"><img class="icon" id="themeIcon" src="icons/sun.svg" alt="Day / Night"></button>
+  </div>
+
+  <div class="hero">
+    <h1 id="title" data-text="Artificial Intelligence" data-text-ar="الذكاء الاصطناعي"></h1>
+    <p id="hello" data-ar="أهلا بك في موقعي عن الذكاء الاصطناعي.">Welcome to my AI website.</p>
+    <p data-ar="الذكاء الاصطناعي هو برنامج كمبيوتر يقدر يتعلم. يقدر يحكي ويكتب ويجاوب على الأسئلة ويرسم صور. والدماغ اللي جواه اسمه <b>النموذج</b>.">AI is a computer program that can learn. It can talk, write, answer questions and make pictures. The brain inside it is called a <b>model</b>.</p>
+    <a class="back" href="how.html" data-ar="كيف يعمل؟">How does it work?</a>
+  </div>
+
+  <h2 data-ar="الشركات الكبيرة">The Big Companies</h2>
+
+  <table class="companies">
+    <tr>
+      <td>
+        <a href="anthropic.html">
+          <img src="images/anthropic.png" alt="Anthropic">
+          <br>
+          Anthropic
+        </a>
+      </td>
+      <td>
+        <a href="openai.html">
+          <img src="images/openai.png" alt="OpenAI">
+          <br>
+          OpenAI
+        </a>
+      </td>
+      <td>
+        <a href="google.html">
+          <img src="images/google.png" alt="Google">
+          <br>
+          Google
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <div class="box">
+    <h2 data-ar="ترتيب أقوى النماذج">Leaderboard</h2>
+    <p data-ar="الناس بيصوتوا للجواب الأفضل على موقع LMArena، والأصوات بتعمل نتيجة.">People vote for the better answer on LMArena. The votes make a score.</p>
+
+    <table>
+      <tr>
+        <th data-ar="المركز">Rank</th>
+        <th data-ar="النموذج">Model</th>
+        <th data-ar="الشركة">Company</th>
+        <th data-ar="النتيجة">Score</th>
+      </tr>
+      <tr class="gold">
+        <td>1</td>
+        <td>Gemini 4 Carbon</td>
+        <td>Google</td>
+        <td>1527</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Gemini 4 Argon</td>
+        <td>Google</td>
+        <td>1520</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Gemini 4 Neon</td>
+        <td>Google</td>
+        <td>1512</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Muse Wonder</td>
+        <td>Meta</td>
+        <td>1512</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Claude Opus 5.5</td>
+        <td>Anthropic</td>
+        <td>1507</td>
+      </tr>
+      <tr class="more hidden">
+        <td>6</td>
+        <td>Claude Fable 5</td>
+        <td>Anthropic</td>
+        <td>1504</td>
+      </tr>
+      <tr class="more hidden">
+        <td>7</td>
+        <td>Claude Opus 4.6</td>
+        <td>Anthropic</td>
+        <td>1503</td>
+      </tr>
+      <tr class="more hidden">
+        <td>8</td>
+        <td>Claude Fable 5.2</td>
+        <td>Anthropic</td>
+        <td>1502</td>
+      </tr>
+      <tr class="more hidden">
+        <td>9</td>
+        <td>Claude Fable 5.1</td>
+        <td>Anthropic</td>
+        <td>1502</td>
+      </tr>
+      <tr class="more hidden">
+        <td>10</td>
+        <td>Claude Opus 4.7</td>
+        <td>Anthropic</td>
+        <td>1501</td>
+      </tr>
+      <tr class="more hidden">
+        <td>25</td>
+        <td>GPT-5.6 Sol</td>
+        <td>OpenAI</td>
+        <td>1485</td>
+      </tr>
+    </table>
+
+    <p><button class="back" onclick="showMore()" data-ar="عرض المزيد">Show more</button></p>
+    <p data-ar="<i>النتائج من LMArena، نوفمبر 2026.</i>"><i>Scores from LMArena, November 2026.</i></p>
+  </div>
+
+  <div class="footer">
+    <p data-ar="صنع بواسطة آدم نهار - مشروع مدرسي">Made by Adam Nhar - School project</p>
+  </div>
+
+</body>
+</html>

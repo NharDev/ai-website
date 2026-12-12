@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>How AI Works</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Cairo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body onload="start()">
+
+  <div class="top">
+    <a href="index.html" data-ar="الرئيسية">Home</a>
+    <a href="how.html" data-ar="كيف يعمل">How AI Works</a>
+    <a href="anthropic.html">Anthropic</a>
+    <a href="openai.html">OpenAI</a>
+    <a href="google.html">Google</a>
+    <button class="small" id="langButton" onclick="translatePage()">عربي</button>
+    <button class="small" id="themeButton" onclick="changeTheme()"><img class="icon" id="themeIcon" src="icons/sun.svg" alt="Day / Night"></button>
+  </div>
+
+  <div class="hero">
+    <h1 data-ar="كيف يعمل الذكاء الاصطناعي؟">How Does AI Work?</h1>
+    <p data-ar="صناعة نموذج ذكاء اصطناعي بتمر بـ 4 خطوات. اكبس على خطوة عشان تقرأ عنها.">Making an AI model takes 4 steps. Click on a step to read about it.</p>
+  </div>
+
+  <div>
+    <button class="tab active" id="tab1" onclick="showStep(1)" data-ar="1. البيانات">1. Data</button>
+    <button class="tab" id="tab2" onclick="showStep(2)" data-ar="2. التدريب">2. Training</button>
+    <button class="tab" id="tab3" onclick="showStep(3)" data-ar="3. النموذج">3. Model</button>
+    <button class="tab" id="tab4" onclick="showStep(4)" data-ar="4. الجواب">4. Answer</button>
+  </div>
+
+  <div class="panel">
+    <div id="step1">
+      <p class="number">1</p>
+      <h2 data-ar="البيانات">Data</h2>
+      <p data-ar="بيجمعوا كمية ضخمة من النصوص من الكتب والمواقع والكود. أكثر بكثير من اللي بيقدر إنسان يقرأه بحياته كلها.">People collect a huge amount of text from books, websites and code. Much more than a person could read in a whole life.</p>
+      <p class="next" onclick="showStep(2)" data-ar="الخطوة الجاية &larr;">Next step &rarr;</p>
+    </div>
+    <div id="step2" class="hidden">
+      <p class="number">2</p>
+      <h2 data-ar="التدريب">Training</h2>
+      <p data-ar="آلاف الكمبيوترات القوية بتقرأ كل هالنصوص لشهور. النموذج بيحاول يخمن الكلمة الجاية، وكل ما يغلط بيصلح حاله شوي.">Thousands of strong computers read all this text for months. The model tries to guess the next word, and every time it is wrong it fixes itself a little bit.</p>
+      <p class="next" onclick="showStep(3)" data-ar="الخطوة الجاية &larr;">Next step &rarr;</p>
+    </div>
+    <div id="step3" class="hidden">
+      <p class="number">3</p>
+      <h2 data-ar="النموذج">Model</h2>
+      <p data-ar="بالآخر بيصير عنا نموذج بيعرف أي كلمات بتركب مع بعض. بعدين الناس بيعلموه يكون مفيد وآمن.">At the end we have a model that knows which words go together. Then people teach it to be helpful and safe.</p>
+      <p class="next" onclick="showStep(4)" data-ar="الخطوة الجاية &larr;">Next step &rarr;</p>
+    </div>
+    <div id="step4" class="hidden">
+      <p class="number">4</p>
+      <h2 data-ar="الجواب">Answer</h2>
+      <p data-ar="بتكتب سؤال، والنموذج بيكتب الجواب قطعة صغيرة ورا قطعة. عشان هيك بتشوفه وهو بيكتب!">You write a question, and the model writes the answer one small piece at a time. That is why you see it typing!</p>
+      <p class="next" onclick="showStep(1)" data-ar="من الأول">Start again</p>
+    </div>
+  </div>
+
+  <h2 data-ar="كلمات لازم تعرفها">Words you should know</h2>
+  <table class="words">
+    <tr>
+      <td>
+        <b data-ar="توكن">Token</b><br>
+        <span data-ar="قطعة صغيرة من النص زي كلمة.">A small piece of text, like a word.</span>
+      </td>
+      <td>
+        <b data-ar="شبكة عصبية">Neural network</b><br>
+        <span data-ar="دماغ النموذج.">The brain of the model.</span>
+      </td>
+      <td>
+        <b data-ar="برومبت">Prompt</b><br>
+        <span data-ar="السؤال اللي بتكتبه للذكاء الاصطناعي.">The question you write to the AI.</span>
+      </td>
+      <td>
+        <b data-ar="LLM">LLM</b><br>
+        <span data-ar="نموذج لغوي كبير.">Large Language Model.</span>
+      </td>
+    </tr>
+  </table>
+
+  <p><a class="back" href="index.html" data-ar="رجوع للرئيسية">Back to Home</a></p>
+
+  <div class="footer">
+    <p data-ar="صنع بواسطة آدم نهار - مشروع مدرسي">Made by Adam Nhar - School project</p>
+  </div>
+
+</body>
+</html>

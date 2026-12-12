@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>OpenAI - Artificial Intelligence</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Cairo:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="openai.css">
+  <script src="script.js"></script>
+</head>
+<body onload="start()">
+
+  <div class="top">
+    <a href="index.html" data-ar="الرئيسية">Home</a>
+    <a href="how.html" data-ar="كيف يعمل">How AI Works</a>
+    <a href="anthropic.html">Anthropic</a>
+    <a href="openai.html">OpenAI</a>
+    <a href="google.html">Google</a>
+    <button class="small" id="langButton" onclick="translatePage()">عربي</button>
+  </div>
+
+  <div class="chat">
+    <img class="chat-logo" src="images/chatgpt.png" alt="ChatGPT logo">
+    <p class="chat-note" data-ar="هاي الصفحة زي محادثة مع ChatGPT عن OpenAI.">This page is like a chat with ChatGPT about OpenAI.</p>
+
+    <div class="row-user">
+      <div class="bubble user" data-ar="شو هي OpenAI؟">What is OpenAI?</div>
+    </div>
+    <div class="row-ai">
+      <div class="bubble ai">
+        <p data-ar="OpenAI شركة ذكاء اصطناعي من سان فرانسيسكو. بدأت سنة 2015 ومديرها سام ألتمان. وهم اللي عملوني، أنا ChatGPT!">OpenAI is an AI company from San Francisco. It started in 2015 and the boss is Sam Altman. They made me, ChatGPT!</p>
+      </div>
+    </div>
+
+    <div class="row-user">
+      <div class="bubble user" data-ar="بشو انت الأفضل؟">What are you best at?</div>
+    </div>
+    <div class="row-ai">
+      <div class="bubble ai">
+        <ul>
+          <li data-ar="<b>شهرة الذكاء الاصطناعي:</b> نزلت سنة 2022 ووصلت 100 مليون مستخدم بشهرين."><b>Making AI famous:</b> I came out in 2022 and got 100 million users in 2 months.</li>
+          <li data-ar="<b>أكثر مستخدمين:</b> أنا أكثر شات بوت مستعمل بالعالم."><b>Most users:</b> I am the most used chatbot in the world.</li>
+          <li data-ar="<b>الصور والصوت:</b> بقدر أرسم صور وأحكي معك."><b>Pictures and voice:</b> I can make pictures and talk with you.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row-user">
+      <div class="bubble user" data-ar="شو النماذج اللي عندك؟">Which models do you have?</div>
+    </div>
+    <div class="row-ai">
+      <div class="bubble ai">
+        <table>
+          <tr>
+            <th data-ar="النموذج">Model</th>
+            <th data-ar="منيح لـ">Good for</th>
+          </tr>
+          <tr>
+            <td>GPT-6.3 Astra</td>
+            <td data-ar="الأقوى">The strongest one</td>
+          </tr>
+          <tr>
+            <td>GPT-6.2 Sol</td>
+            <td data-ar="الشغل اليومي">Every day work</td>
+          </tr>
+          <tr>
+            <td>GPT-6.1 Terra</td>
+            <td data-ar="سريع ومنيح بالصور">Fast, good with pictures</td>
+          </tr>
+          <tr>
+            <td>GPT-6 Luna</td>
+            <td data-ar="الأرخص">The cheapest</td>
+          </tr>
+        </table>
+        <p data-ar="بترتيب LMArena أفضل نموذج إلي هو GPT-5.6 Sol بالمركز 25.">On the LMArena leaderboard my best model is GPT-5.6 Sol, at number 25.</p>
+      </div>
+    </div>
+
+    <div class="row-user">
+      <div class="bubble user" data-ar="احكيلي معلومة حلوة.">Tell me a fun fact.</div>
+    </div>
+    <div class="row-ai">
+      <div class="bubble ai">
+        <p data-ar="GPT معناها Generative Pre-trained Transformer. والـ Transformer اخترعته جوجل!">GPT means Generative Pre-trained Transformer. And the Transformer was invented by Google!</p>
+      </div>
+    </div>
+
+    <div class="fake-input" data-ar="اكتب رسالة لـ ChatGPT...">Message ChatGPT...</div>
+  </div>
+
+  <p><a class="back" href="index.html" data-ar="رجوع للرئيسية">Back to Home</a></p>
+
+  <div class="footer">
+    <p data-ar="صنع بواسطة آدم نهار - مشروع مدرسي">Made by Adam Nhar - School project</p>
+  </div>
+
+</body>
+</html>
