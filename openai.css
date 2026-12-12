@@ -124,3 +124,15 @@ tr:hover {
   margin-right: 0px;
   margin-left: 30%;
 }
+
+.footer {
+  border-top: 4px solid #10a37f;
+}
+
+.code {
+  border: 2px solid #10a37f;
+}
+
+.code:hover {
+  background-color: #10a37f;
+}

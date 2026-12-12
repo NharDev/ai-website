@@ -138,3 +138,15 @@ summary:hover {
 .arabic .sitelinks td {
   padding: 6px 0px 6px 30px;
 }
+
+.footer {
+  border-top: 4px solid #4285f4;
+}
+
+.code {
+  border: 2px solid #4285f4;
+}
+
+.code:hover {
+  background-color: #4285f4;
+}

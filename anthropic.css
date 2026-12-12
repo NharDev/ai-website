@@ -126,3 +126,15 @@ body {
   padding-left: 0px;
   padding-right: 20px;
 }
+
+.footer {
+  border-top: 4px solid #d97757;
+}
+
+.code {
+  border: 2px solid #d97757;
+}
+
+.code:hover {
+  background-color: #d97757;
+}
