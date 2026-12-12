@@ -1,6 +1,3 @@
-/* my style for the AI website */
-/* made by adam nhar */
-
 body {
   background-color: #14142b;
   color: white;
@@ -22,7 +19,6 @@ p {
   font-size: 18px;
 }
 
-/* arabic writes from right to left */
 .arabic {
   direction: rtl;
 }
@@ -31,7 +27,6 @@ p {
   text-align: right;
 }
 
-/* the menu on top */
 .top {
   background-color: black;
   padding: 12px;
@@ -51,7 +46,6 @@ p {
   background-color: #7b61ff;
 }
 
-/* the small buttons in the menu */
 .small {
   background-color: #7b61ff;
   color: white;
@@ -73,7 +67,6 @@ p {
   height: 18px;
 }
 
-/* the big part on top of the page (no box) */
 .hero {
   width: 60%;
   margin: auto;
@@ -85,7 +78,6 @@ p {
   color: #c9c6e8;
 }
 
-/* a box for the text */
 .box {
   width: 55%;
   margin: auto;
@@ -105,7 +97,6 @@ li {
   margin: 6px;
 }
 
-/* tables */
 table {
   margin: auto;
   font-size: 17px;
@@ -137,7 +128,6 @@ tr:hover {
   display: none;
 }
 
-/* buttons */
 .back {
   background-color: #7b61ff;
   color: white;
@@ -160,7 +150,6 @@ tr:hover {
   border-radius: 15px;
 }
 
-/* a strip for the fun fact (not a box) */
 .strip {
   background-color: #7b61ff;
   padding: 15px;
@@ -193,7 +182,6 @@ tr:hover {
   opacity: 0.7;
 }
 
-/* the github link */
 .code {
   display: inline-block;
   margin-top: 12px;
@@ -210,8 +198,6 @@ tr:hover {
   color: white;
 }
 
-/* ===== home page ===== */
-
 #title {
   color: #7b61ff;
 }
@@ -225,7 +211,6 @@ tr:hover {
   padding: 10px;
 }
 
-/* stop the whole row from changing color, only the logo moves */
 .companies tr:hover {
   background-color: transparent;
 }
@@ -250,8 +235,6 @@ tr:hover {
 .companies a:hover {
   color: #7b61ff;
 }
-
-/* ===== small cards next to each other ===== */
 
 .cards {
   width: 70%;
@@ -279,9 +262,6 @@ tr:hover {
   font-size: 16px;
 }
 
-/* ===== how it works page ===== */
-
-/* the 4 buttons on top */
 .tab {
   background-color: #1f1f3d;
   color: white;
@@ -301,7 +281,6 @@ tr:hover {
   background-color: #7b61ff;
 }
 
-/* the step that you see */
 .panel {
   width: 55%;
   margin: 20px auto;
@@ -335,7 +314,6 @@ tr:hover {
   border-radius: 15px 0px 0px 15px;
 }
 
-/* the 4 small words next to each other */
 .words {
   width: 70%;
 }
@@ -351,7 +329,6 @@ tr:hover {
 .words tr:hover {
   background-color: transparent;
 }
-/* ===== light theme (day) ===== */
 
 .light {
   background-color: #f3f1ff;
@@ -437,8 +414,6 @@ tr:hover {
   background-color: white;
 }
 
-/* ===== day and night change slowly ===== */
-
 .top,
 .box,
 .panel,
@@ -447,8 +422,6 @@ tr:hover {
 .words td {
   transition: background-color 0.6s, color 0.6s;
 }
-
-/* ===== small hover animations ===== */
 
 .top a,
 .small,
@@ -473,7 +446,6 @@ td {
   transform: translateY(-4px);
 }
 
-/* the sun and moon turn a little when the theme changes */
 .icon {
   transition: transform 0.6s;
 }
